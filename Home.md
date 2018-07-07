@@ -29,3 +29,4 @@ sudo nano /lib/systemd/system/tamata-gps.service
     sudo systemctl start tamata-gps.service
     sudo systemctl stop tamata-gps.service
 
+Log file will be generated as .txt at /home/pi/code/Tamata-GpsD/GpsPython/log directory
