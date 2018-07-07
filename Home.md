@@ -4,7 +4,7 @@ Python as Service
 
 Create a script on /lib/systemd/system
 sudo nano /lib/systemd/system/tamata-gps.service
-
+`
 [Unit]
 Description=Tamata Gps Tracker
 After=multi-user.target
@@ -16,15 +16,16 @@ Restart=on-abort
  
 [Install]
 WantedBy=multi-user.target
-
+`
+### Giving rights to execute the service
 chmod 644 /lib/systemd/system/tamata-gps.service
 chmod +x /lib/systemd/system/tamata-gps.service
 
-Declare service 
+### Service declaration
 sudo systemctl daemon-reload
 sudo systemctl enable tamata-gps.service
 
-Command start / stop
+### Command start / stop
 sudo systemctl start tamata-gps.service
 sudo systemctl stop tamata-gps.service
 
