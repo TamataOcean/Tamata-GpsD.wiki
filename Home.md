@@ -18,14 +18,14 @@ sudo nano /lib/systemd/system/tamata-gps.service
     WantedBy=multi-user.target
 `
 ### Giving rights to execute the service
-chmod 644 /lib/systemd/system/tamata-gps.service
-chmod +x /lib/systemd/system/tamata-gps.service
+    chmod 644 /lib/systemd/system/tamata-gps.service
+    chmod +x /lib/systemd/system/tamata-gps.service
 
 ### Service declaration
-sudo systemctl daemon-reload
-sudo systemctl enable tamata-gps.service
+    sudo systemctl daemon-reload
+    sudo systemctl enable tamata-gps.service
 
 ### Command start / stop
-sudo systemctl start tamata-gps.service
-sudo systemctl stop tamata-gps.service
+    sudo systemctl start tamata-gps.service
+    sudo systemctl stop tamata-gps.service
 
